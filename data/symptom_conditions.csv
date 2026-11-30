@@ -1,0 +1,33 @@
+symptoms,condition
+"runny nose sneezing sore throat cough mild fever",Common Cold
+"sneezing congestion runny nose cough",Common Cold
+"sore throat nasal congestion fatigue",Common Cold
+"cough runny nose headache sneezing",Common Cold
+"sneezing itchy eyes runny nose congestion",Seasonal Allergies
+"itchy eyes watery eyes sneezing",Seasonal Allergies
+"runny nose itchy throat sneezing",Seasonal Allergies
+"nasal congestion watery eyes itching",Seasonal Allergies
+"high fever chills body aches fatigue cough",Influenza
+"fever muscle aches headache chills",Influenza
+"cough fever fatigue body aches",Influenza
+"chills headache high fever sore throat",Influenza
+"severe headache nausea sensitivity to light",Migraine
+"throbbing headache sensitivity to sound nausea",Migraine
+"one sided headache light sensitivity",Migraine
+"headache nausea vomiting sensitivity to light",Migraine
+"diarrhea nausea vomiting stomach cramps",Gastroenteritis
+"vomiting diarrhea abdominal pain nausea",Gastroenteritis
+"stomach cramps diarrhea fever nausea",Gastroenteritis
+"abdominal cramps vomiting",Gastroenteritis
+"heartburn chest discomfort sour taste after eating",Acid Reflux
+"acid taste heartburn burping",Acid Reflux
+"burning chest sensation after meals",Acid Reflux
+"heartburn indigestion sour taste",Acid Reflux
+"mild headache pressure around forehead neck tension",Tension Headache
+"headache tight neck shoulder tension",Tension Headache
+"pressure headache stress neck pain",Tension Headache
+"forehead pain neck stiffness",Tension Headache
+"burning urination frequent urination lower abdominal pain",Urinary Tract Infection
+"painful urination urgency frequent urination",Urinary Tract Infection
+"urinary urgency pelvic discomfort",Urinary Tract Infection
+"burning urination cloudy urine",Urinary Tract Infection
