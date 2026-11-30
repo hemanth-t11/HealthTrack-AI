@@ -71,7 +71,7 @@ When a user enters symptoms:
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-github-repository-url>
+git clone https://github.com/hemanth-t11/HealthTrack-AI.git
 ```
 
 ### 2. Navigate to the Project Folder
